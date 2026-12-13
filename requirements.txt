@@ -7,5 +7,5 @@
 # core/static/core/{css,js} para que el proyecto funcione sin CDN.
 
 asgiref==3.12.1
-django==6.1.1
+django==6.1.4
 sqlparse==0.6.0
